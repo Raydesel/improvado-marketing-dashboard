@@ -6,8 +6,8 @@ Synthetic data and dashboard for the Improvado Technical Customer Success assign
 
 ## Links
 
-- Live dashboard (Looker Studio): [ADD LINK]
-- Video walkthrough (unlisted): [ADD LINK]
+- Live dashboard (Looker Studio): https://datastudio.google.com/s/nCVHo5yXI08
+- Video walkthrough (unlisted): https://www.youtube.com/watch?v=EVxfFxWP8Iw
 
 ## What's in this repo
 
